@@ -1,0 +1,6 @@
+{
+  "name": "Jobverse App",
+  "description": "A localized marketplace connecting skilled experts with service seekers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
